@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JayNet — WiFi ISP Portal</title>
+  <link rel="stylesheet" href="/static/css/app.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <span class="logo">J</span>
+        <div>JayNet<br /><small>WiFi ISP Portal</small></div>
+      </div>
+      <nav class="nav" id="nav">
+        <div class="nav-section">Overview</div>
+        <a data-route="dashboard" href="#/dashboard"><span class="ico">▦</span> Dashboard</a>
+        <a data-route="active" href="#/active"><span class="ico">⚡</span> Active Sessions</a>
+        <div class="nav-section">Hotspot</div>
+        <a data-route="users" href="#/users"><span class="ico">👥</span> Users</a>
+        <a data-route="profiles" href="#/profiles"><span class="ico">▤</span> Profiles</a>
+        <a data-route="vouchers" href="#/vouchers"><span class="ico">🎟</span> Vouchers</a>
+        <div class="nav-section">Business</div>
+        <a data-route="reports" href="#/reports"><span class="ico">📊</span> Reports</a>
+        <a data-route="settings" href="#/settings"><span class="ico">⚙</span> Settings</a>
+      </nav>
+      <div class="sidebar-foot">JayNet v1.0 · MikroTik Hotspot</div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div style="display:flex;align-items:center;gap:12px">
+          <button class="menu-btn" id="menuBtn">☰</button>
+          <h2 id="pageTitle">Dashboard</h2>
+        </div>
+        <div class="right">
+          <span class="pill" id="modePill">…</span>
+          <div class="userchip">
+            <span class="avatar" id="avatar">A</span>
+            <span id="whoami">admin</span>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="logoutBtn">Logout</button>
+        </div>
+      </header>
+      <main class="content" id="view">
+        <div class="center-load"><div class="spinner"></div></div>
+      </main>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modalRoot"></div>
+  <div class="toasts" id="toasts"></div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/ui.js"></script>
+  <script src="/static/js/pages.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
